@@ -32,3 +32,4 @@ langchain-community
 yfinance
 beautifulsoup4
 requests
+openai>=1.40.0
